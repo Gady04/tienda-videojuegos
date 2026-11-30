@@ -204,3 +204,25 @@ section, nav, footer {
 .cart-bounce {
     animation: cartBounce 0.45s ease;
 }
+
+/* Estilos del Modal de Administración */
+.admin-modal {
+    background-color: var(--xbox-card) !important;
+    color: var(--xbox-text-light) !important;
+    border: 1px solid #20e070 !important;
+    border-radius: 12px;
+}
+
+.admin-header {
+    background-color: #0a0a0a !important;
+    color: #20e070 !important;
+    border-bottom: 1px solid #333333 !important;
+}
+
+#admin-lista-juegos .list-group-item {
+    background-color: #262626 !important;
+    color: #ffffff !important;
+    border: 1px solid #3a3a3a !important;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
