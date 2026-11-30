@@ -130,13 +130,45 @@ section, nav, footer {
     border: 1px solid var(--xbox-green);
 }
 
-.modal-content {
-    background-color: var(--xbox-card);
-    border: 1px solid var(--xbox-green);
+/* Estilos corregidos del Modal del Carrito */
+#modalCarrito .modal-content {
+    background-color: var(--xbox-card) !important;
+    color: var(--xbox-text-light) !important;
+    border: 1px solid #ffc107 !important;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85);
 }
 
-.modal-header {
-    background-color: var(--xbox-green);
+#modalCarrito .modal-header {
+    background-color: #0a0a0a !important;
+    color: #ffc107 !important;
+    border-bottom: 1px solid #333333 !important;
+}
+
+#modalCarrito .btn-close {
+    filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+#modalCarrito .modal-body,
+#modalCarrito .modal-body > div > span:first-child {
+    color: #ffffff !important;
+}
+
+#lista-carrito .list-group-item {
+    background-color: #262626 !important;
+    color: #ffffff !important;
+    border: 1px solid #3a3a3a !important;
+    border-radius: 8px;
+    margin-bottom: 8px;
+}
+
+#modalCarrito #total-carrito,
+#modalCarrito #lista-carrito .precio-xbox {
+    color: #20e070 !important;
+}
+
+#modalCarrito .modal-footer {
+    border-top: 1px solid #333333 !important;
 }
 
 .border-xbox {
@@ -150,8 +182,4 @@ section, nav, footer {
 
 .tracking-wider {
     letter-spacing: 0.5px;
-}
-
-.card-xbox {
-    background-color: var(--xbox-card) !important;
 }
